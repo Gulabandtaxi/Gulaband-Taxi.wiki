@@ -6,4 +6,4 @@ Custom tour packages: Arranges customized travel itineraries and sightseeing tri
 Hotel bookings: Provides assistance with hotel reservations. 
 How to book
 You can contact Gulaband Taxi for bookings and service inquiries through the following channels: 
-Phone: +91 94129 99162, +91 82734 05335
+Phone: +91 94129 99162,
